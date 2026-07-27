@@ -44,14 +44,6 @@ Since this project has **zero dependencies or build steps**, running it is insta
 
 ---
 
-## 🌐 GitHub Pages Deployment
-
-This project is 100% optimized for [GitHub Pages](https://pages.github.com/):
-1. Go to your GitHub Repository **Settings** > **Pages**.
-2. Select **Deploy from a branch** and choose the `main` branch / `root` folder.
-3. Your 3D landing page will be live in seconds!
-
----
 
 ## 🎨 Design & Palette
 
